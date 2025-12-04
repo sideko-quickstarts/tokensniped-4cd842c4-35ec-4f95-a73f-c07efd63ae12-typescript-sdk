@@ -1,0 +1,153 @@
+{
+  "id": "5b1eb632-47e1-4c51-a894-6a2166db8a86",
+  "tracked_paths": [
+    {
+      "editable": true,
+      "path": ".github/workflows/publish.yml"
+    },
+    {
+      "editable": true,
+      "path": ".github/workflows/run-tests.yml"
+    },
+    {
+      "editable": true,
+      "path": ".gitignore"
+    },
+    {
+      "editable": false,
+      "path": "biome.json"
+    },
+    {
+      "editable": false,
+      "path": "jest.config.json"
+    },
+    {
+      "editable": false,
+      "path": "jest.setup.js"
+    },
+    {
+      "editable": true,
+      "path": "package.json"
+    },
+    {
+      "editable": true,
+      "path": "src/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/environment.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/request-types.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/pet/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/pet/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/pet/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/pet/resource-client.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/store/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/store/index.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/store/order/README.md"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/store/order/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/store/order/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/store/order/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/resources/store/request-types.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/resources/store/resource-client.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/api-res.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/category.ts"
+    },
+    {
+      "editable": true,
+      "path": "src/types/index.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/order-status-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/order.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/pet-find-by-status-status-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/pet-status-enum.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/pet.ts"
+    },
+    {
+      "editable": false,
+      "path": "src/types/tag.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/pet.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "test/store-order.test.ts"
+    },
+    {
+      "editable": false,
+      "path": "tsconfig.json"
+    }
+  ]
+}
